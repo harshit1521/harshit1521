@@ -24,13 +24,6 @@
 
 <br/>
 
-  <img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshit1521&theme=tokyonight&layout=compact&hide_border=true&hide_progress=false&langs_count=6&border_radius=0"
-  alt="Top Languages"
-  width="49%"
-  height="230"
-/>
-
 <details>
   <summary><b>also worked on</b></summary>
 
